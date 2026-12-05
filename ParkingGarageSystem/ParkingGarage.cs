@@ -6,5 +6,6 @@ namespace ParkingGarageSystem
 {
     internal class ParkingGarage
     {
+        public 
     }
 }
